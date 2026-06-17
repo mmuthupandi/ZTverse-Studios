@@ -1,3 +1,5 @@
+import logo from '../assets/logo only.png';
+import logoTab from '../assets/ztverse_logo.png';
 import { Link } from 'react-router-dom';
 
 export default function Navbar() {
@@ -10,8 +12,8 @@ export default function Navbar() {
               <div className="navbar-content-flex" data-w-id="b073285d-e1ec-cbc8-1dc9-cb46b9cacb9b">
                 <div className="nav-left-content">
                   <Link aria-current="page" className="navbar-logo-block w-nav-brand w--current" to="/">
-                    <img alt="" className="navbar-logo desktob" loading="lazy" src="/images/ztverse_logo.png" style={{ width: '100%', maxWidth: '240px', height: 'auto', objectFit: 'contain', marginTop: '5px' }} />
-                    <img alt="" className="navbar-logo tab" loading="lazy" src="/images/ztverse_logo.png" style={{ width: '100%', maxWidth: '240px', height: 'auto', objectFit: 'contain', marginTop: '5px' }} />
+                    <img alt="ZTverse Studios" className="navbar-logo desktob" loading="lazy" src={logo} style={{ width: '100%', maxWidth: '240px', height: 'auto', objectFit: 'contain', marginTop: '5px' }} />
+                    <img alt="ZTverse Studios" className="navbar-logo tab" loading="lazy" src={logoTab} style={{ width: '100%', maxWidth: '240px', height: 'auto', objectFit: 'contain', marginTop: '5px' }} />
                   </Link>
                 </div>
                 <nav className="menu-wrapper w-nav-menu" role="navigation">
